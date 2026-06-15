@@ -1,0 +1,24 @@
+{
+  "name": "vite_testing",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "vitest": "^4.1.9"
+  },
+  "scripts": {
+    "test": "vitest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/supertest": "^7.2.0",
+    "express": "^5.2.1",
+    "prisma": "^7.8.0",
+    "supertest": "^7.2.2",
+    "zod": "^4.4.3"
+  }
+}
